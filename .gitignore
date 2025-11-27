@@ -1,0 +1,19 @@
+# 1. 가상환경 및 설정 파일
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# 2. 용량 큰 모델 파일 (깃허브 업로드 금지 목록)
+output/
+ckpt/
+vocoder/pretrained_models/
+data/
+preprocessed/
+*.pth.tar
+*.pt
+*.zip
+
+# 3. 결과물 (선택)
+*.wav
+*.png
